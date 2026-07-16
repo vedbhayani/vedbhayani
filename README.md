@@ -19,4 +19,4 @@ Electrical Engineering student at Texas A&M University, minoring in Engineering 
 3rd place, Texas A&M Chemistry Poster Symposium, for independent research on mesoporous silica nanoparticle drug delivery systems. Active in IEEE Student Chapter, GESO, and GLFO.
 
 ## Let's connect
-
+[LinkedIn] https://www.linkedin.com/in/ved-bhayani/
