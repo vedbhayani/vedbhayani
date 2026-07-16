@@ -1,9 +1,3 @@
-## Hi there 👋
-
-<!--
-**vedbhayani/vedbhayani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
 # Hi, I'm Ved Bhayani
 
 Electrical Engineering student at Texas A&M University, minoring in Engineering Project Management & Finance. I like building things that sit at the intersection of hardware, software, and business.
